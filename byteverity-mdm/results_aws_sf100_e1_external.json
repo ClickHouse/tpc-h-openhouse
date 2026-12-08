@@ -1,7 +1,7 @@
 {
   "schema_version": "byteverity.tpch_openhouse_aws_e1_sf100.v2",
   "generated_utc": "2026-12-07T19:45:41.729230+00:00",
-  "status": "AWS_E1_EXTERNAL_VERIFIED_DRAFT_ONLY",
+  "status": "AWS_E1_EXTERNAL_VERIFIED",
   "tpc_fair_use_notice": "TPC-H derived / OpenHouse unaudited benchmark qualification; not an official audited TPC-H publication. QphH and $/QphH are not claimed.",
   "engine": "ByteVerity MDM v6.0 (M4.2)",
   "total_exact_across_4_runs": "88/88 (100%)",
@@ -36,8 +36,8 @@
       "total_queries": 22,
       "cold_sum_s": 99.447,
       "hot_best_of_3_sum_s": 67.031,
-      "cost_per_suite_usd": 0.013157,
-      "cost_x_runtime_combined_usds": 0.8819,
+      "cost_per_suite_usd": 0.013946,
+      "cost_x_runtime_combined_usds": 0.9348,
       "cost_x_runtime_compute_only_usds": 0.7638,
       "cpu_s_total": 2434.72,
       "vmhwm_mib": 2340.55,
@@ -72,8 +72,8 @@
       "total_queries": 22,
       "cold_sum_s": 171.375,
       "hot_best_of_3_sum_s": 167.212,
-      "cost_per_suite_usd": 0.03282,
-      "cost_x_runtime_combined_usds": 5.4879,
+      "cost_per_suite_usd": 0.034789,
+      "cost_x_runtime_combined_usds": 5.8172,
       "cost_x_runtime_compute_only_usds": 4.7532,
       "cpu_s_total": 1660.58,
       "vmhwm_mib": 1966.07,
@@ -201,5 +201,11 @@
       "parquet_tier_8g_valid": "21/22 (Q13 OOM)",
       "parquet_tier_4g_valid": "20/22 (Q10,Q13 OOM)"
     }
+  },
+  "pricing_assumptions_usd_hr": {
+    "c6a.4xlarge_compute": 0.612,
+    "c6a.4xlarge_combined_gp3": 0.749,
+    "c8g.4xlarge_compute": 0.6381,
+    "c8g.4xlarge_combined_gp3": 0.7066
   }
 }

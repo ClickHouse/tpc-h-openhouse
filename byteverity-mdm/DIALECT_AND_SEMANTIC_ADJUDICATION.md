@@ -1,6 +1,5 @@
 # TPC-H OpenHouse — SQL Dialect, Semantic & Numerical Adjudication (ByteVerity MDM v6.0 M4.2)
 
-> **Status:** `DRAFT ONLY — SUBMITTED = 0`  
 > **TPC Fair Use Notice:** All results are **TPC-H derived (TPC-H OpenHouse unaudited benchmark runs)**, NOT audited official TPC publications (`QphH` and `$/QphH` are not claimed).  
 > **Engine:** ByteVerity MDM v6.0 Phase M4.2 (`x86-64-v3`, `ZMM=0`, `EVEX/k-reg=0`, plus `arm64`, Ed25519-signed).
 
@@ -24,5 +23,5 @@
 
 ## 3. Honest In-RAM vs Out-of-Core Crossover Disclosure
 
-- **Out-of-Core `SF100` (`8G` & `4G` zero-swap, AWS `E1 External`):** MDM v6.0 M4.2 decisively beats DuckDB 2.0.1 Native on `Cost × Runtime` (`8.77×` better on ARM64 `8G`, `2.63×` better on AMD64 `8G`, `1.80×` better on ARM64 `4G`) with `0` cgroup stalls at `4G` (`1,966–1,995 MiB` `VmHWM` vs DuckDB's `3,722–3,747 MiB` and `900K+` stalls), while DuckDB Parquet OOMs (`Q13` at `8G`, `Q10+Q13` at `4G`).
+- **Out-of-Core `SF100` (`8G` & `4G` zero-swap, AWS `E1 External`):** MDM v6.0 M4.2 decisively beats DuckDB 2.0.1 Native on `Cost × Runtime` (`8.77×` better on ARM64 `8G`, `2.48×` better on AMD64 `8G` (matched `$0.7490/hr` `c6a.4xlarge` combined rate: `0.9348` vs `2.3211`), `1.80×` better on ARM64 `4G`) with `0` cgroup stalls at `4G` (`1,966–1,995 MiB` `VmHWM` vs DuckDB's `3,722–3,747 MiB` and `900K+` stalls), while DuckDB Parquet OOMs (`Q13` at `8G`, `Q10+Q13` at `4G`).
 - **Memory-Resident `SF10` (`8G` zero-swap, `12T` local):** When the entire `SF10` dataset fits comfortably in RAM, **DuckDB 2.0.1 Native is `3.05×` faster on wall-clock (`1.497 s` vs MDM v6.0 M4.2 `4.561 s` hot, `49.1 s` vs `94.1 s` CPU)** while MDM v6.0 M4.2 wins `Q04` (`1.54×`), uses `25.2%` less storage (`1.97 GiB` vs `2.63 GiB`), and holds `27.2%` lower cgroup peak RAM (`3,648 MiB` vs `5,008 MiB`). MDM v6.0 M4.2 prioritizes strict `MemoryLedger` accounting and exact arithmetic over unconstrained in-RAM micro-latency.
