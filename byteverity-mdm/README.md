@@ -34,8 +34,10 @@ python3 run.py \
 ```
 
 ## Receipts Included
-- [`results_aws_sf100_e1_external.json`](results_aws_sf100_e1_external.json) — Live AWS `E1 External` `SF100` (`866M` rows) `88/88` exact across `c6a.4xlarge` (`x86_64`) and `c8g.4xlarge` (`arm64`) at both `8G` and `4G` zero-swap cgroup tiers.
-- [`results_sf10_8g_local.json`](results_sf10_8g_local.json) — Fresh controlled `SF10` (`8G` zero-swap, `12T`) `22/22 EXACT` head-to-head receipt vs `DuckDB 2.0.1 Native` (including honest in-RAM crossover disclosure).
+- `results_sf100/*.json` & `results_enriched_sf100/*.json` — Standard OpenHouse-schema (`22 × [hot1, hot2, hot3]` + `costs[]`) JSON files for all four verified AWS `us-east-1` `SF100` runs (`c6a.4xlarge` `x86_64` and `c8g.4xlarge` `arm64`, each at `8G` and `4G` zero-swap cgroup tiers), directly ingestible by `_analyze/ingest_results.sh`.
+- `results_sf10/local_x86_64_8g_12t_sf10.json` — Standard OpenHouse-schema raw timings for the controlled local `SF10` (`8G` zero-swap, `12T`) run (intentionally omitted from `results_enriched_sf10/` because local runs do not have cloud billing rates).
+- [`results_aws_sf100_e1_external.json`](results_aws_sf100_e1_external.json) — Consolidated live AWS `E1 External` `SF100` (`866M` rows) `88/88` exact receipt including cgroup memory peaks, `PRAGMA MEMORY_RECONCILE`, and matched `DuckDB 2.0.1` references.
+- [`results_sf10_8g_local.json`](results_sf10_8g_local.json) — Detailed controlled `SF10` (`8G` zero-swap, `12T`) `22/22 EXACT` head-to-head receipt vs `DuckDB 2.0.1 Native` (including honest in-RAM crossover disclosure).
 
 ## Licensing
 - Evaluation binaries (`mdm60-compile`, `mdm60-server`, `mdm60-client`) are free for public benchmarking & non-production evaluation (Schedule C) and personal non-commercial use (Schedule A) under the [ByteVerity Software & Evaluation Licence v1.0](https://byteverity.github.io/byteverity-mdm/license.html) (`mohit@byteverity.com`).
