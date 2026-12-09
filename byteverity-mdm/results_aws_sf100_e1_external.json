@@ -1,0 +1,211 @@
+{
+  "schema_version": "byteverity.tpch_openhouse_aws_e1_sf100.v2",
+  "generated_utc": "2026-12-07T19:45:41.729230+00:00",
+  "status": "AWS_E1_EXTERNAL_VERIFIED",
+  "tpc_fair_use_notice": "TPC-H derived / OpenHouse unaudited benchmark qualification; not an official audited TPC-H publication. QphH and $/QphH are not claimed.",
+  "engine": "ByteVerity MDM v6.0 (M4.2)",
+  "total_exact_across_4_runs": "88/88 (100%)",
+  "release_artifacts": {
+    "linux_x86_64": {
+      "tarball": "byteverity-mdm-v6.0-linux-x86_64.tar.gz",
+      "sha256": "919c94e92320c114051ba4dda598d10b09167ff702c579181e6a3696dd07d684",
+      "mdm60_server_sha256": "35e3ae4fe51168e0d47c8b35e6aa571214827f09baf7af3e69ed2f2cf9796456",
+      "mdm60_compile_sha256": "4783b59f091ddb33619c129d8b568a2d52294ea6ceb06a51ac635fe8c8cd10d1",
+      "mdm60_client_sha256": "cdd80074bcefa87e71a27401f7656c7bc0c210c7f00d41e1a0b129913fa14edc",
+      "isa": "x86-64-v3 (ZMM=0, EVEX/k-reg=0)"
+    },
+    "linux_arm64": {
+      "tarball": "byteverity-mdm-v6.0-linux-arm64.tar.gz",
+      "sha256": "39f1482937e3c3b9ab425af6186779e809063df96034419a306ce30f97653178",
+      "mdm60_server_sha256": "668a315025f08b81e37d7c9c44b4c18f203079bcb175783ccb4d0bd55eb8d7d8",
+      "mdm60_compile_sha256": "0bf993ba7e31d15a11847f66062625f8667de606ade8dcbfdf7ea612e48ed2bc",
+      "mdm60_client_sha256": "59a1148766ecbbe4ba135dc6f33dc7d4c6d2174c5a3281afdb57e29e7e057edd",
+      "isa": "ARMv8.2-A (aarch64)"
+    },
+    "ed25519_pubkey_sha256": "c274ef1051cdc5d064141672b4ef4426682c85453bf68e7ee55aa07c210237a5"
+  },
+  "amd64_c6a_4xlarge": {
+    "machine": "c6a.4xlarge",
+    "arch": "x86_64",
+    "threads": 16,
+    "compile_8g_wall_s": 219.75,
+    "mdm50_gib": 20.2174,
+    "tier_8g": {
+      "tier": "8G",
+      "valid_exact": 22,
+      "total_queries": 22,
+      "cold_sum_s": 99.447,
+      "hot_best_of_3_sum_s": 67.031,
+      "cost_per_suite_usd": 0.013946,
+      "cost_x_runtime_combined_usds": 0.9348,
+      "cost_x_runtime_compute_only_usds": 0.7638,
+      "cpu_s_total": 2434.72,
+      "vmhwm_mib": 2340.55,
+      "vmswap_mib": 0.0,
+      "ebs_read_gb": 94.654,
+      "ebs_write_gb": 3.601,
+      "cgroup": {
+        "cg_peak_mib": 8192.0,
+        "swap_peak_bytes": 0,
+        "cg_max": 44999,
+        "cg_oom_kill": 0
+      },
+      "memory_reconcile": {
+        "ledger_root_used": 572883392,
+        "ledger_root_cap": 6012954214,
+        "ledger_effective_cap": 5979399782,
+        "eps_bytes": 33554432,
+        "global_alloc_live": 72555296,
+        "smaps_rss_anon": 581758976,
+        "smaps_rss": 593358848,
+        "cgroup_memory_current": 8528986112,
+        "cgroup_memory_peak": 8589934592,
+        "cgroup_swap_peak": 0,
+        "untracked_mmap_count": 0,
+        "drift_bytes": 8875584,
+        "within_eps": true
+      }
+    },
+    "tier_4g": {
+      "tier": "4G",
+      "valid_exact": 22,
+      "total_queries": 22,
+      "cold_sum_s": 171.375,
+      "hot_best_of_3_sum_s": 167.212,
+      "cost_per_suite_usd": 0.034789,
+      "cost_x_runtime_combined_usds": 5.8172,
+      "cost_x_runtime_compute_only_usds": 4.7532,
+      "cpu_s_total": 1660.58,
+      "vmhwm_mib": 1966.07,
+      "vmswap_mib": 0.0,
+      "ebs_read_gb": 340.778,
+      "ebs_write_gb": 3.571,
+      "cgroup": {
+        "cg_peak_mib": 3278.19,
+        "swap_peak_bytes": 0,
+        "cg_max": 0,
+        "cg_oom_kill": 0
+      },
+      "memory_reconcile": {
+        "ledger_root_used": 132900152,
+        "ledger_root_cap": 3006477107,
+        "ledger_effective_cap": 2972922675,
+        "eps_bytes": 33554432,
+        "global_alloc_live": 71274552,
+        "smaps_rss_anon": 140668928,
+        "smaps_rss": 152158208,
+        "cgroup_memory_current": 1522819072,
+        "cgroup_memory_peak": 3437428736,
+        "cgroup_swap_peak": 0,
+        "untracked_mmap_count": 0,
+        "drift_bytes": 7768776,
+        "within_eps": true
+      }
+    },
+    "matched_duckdb_2_0_1_native_reference": {
+      "tier_8g_hot_s": 105.62,
+      "tier_8g_cxr_combined_usds": 2.3211,
+      "tier_8g_valid": "22/22",
+      "tier_4g_hot_s": 148.19,
+      "tier_4g_cxr_combined_usds": 4.5688,
+      "tier_4g_valid": "22/22",
+      "parquet_tier_8g_valid": "21/22 (Q13 OOM)",
+      "parquet_tier_4g_valid": "20/22 (Q10,Q13 OOM)"
+    }
+  },
+  "arm64_c8g_4xlarge": {
+    "machine": "c8g.4xlarge",
+    "arch": "aarch64",
+    "threads": 16,
+    "compile_8g_wall_s": 182.84,
+    "mdm50_gib": 20.2174,
+    "tier_8g": {
+      "tier": "8G",
+      "valid_exact": 22,
+      "total_queries": 22,
+      "cold_sum_s": 73.607,
+      "hot_best_of_3_sum_s": 51.529,
+      "cost_per_suite_usd": 0.010114,
+      "cost_x_runtime_combined_usds": 0.5212,
+      "cost_x_runtime_compute_only_usds": 0.4706,
+      "cpu_s_total": 1424.62,
+      "vmhwm_mib": 2345.25,
+      "vmswap_mib": 0.0,
+      "ebs_read_gb": 100.429,
+      "ebs_write_gb": 3.601,
+      "cgroup": {
+        "cg_peak_mib": 8192.0,
+        "swap_peak_bytes": 0,
+        "cg_max": 47942,
+        "cg_oom_kill": 0
+      },
+      "memory_reconcile": {
+        "ledger_root_used": 573559864,
+        "ledger_root_cap": 6012954214,
+        "ledger_effective_cap": 5979399782,
+        "eps_bytes": 33554432,
+        "global_alloc_live": 74699576,
+        "smaps_rss_anon": 582606848,
+        "smaps_rss": 592658432,
+        "cgroup_memory_current": 8530530304,
+        "cgroup_memory_peak": 8589934592,
+        "cgroup_swap_peak": 0,
+        "untracked_mmap_count": 0,
+        "drift_bytes": 9046984,
+        "within_eps": true
+      }
+    },
+    "tier_4g": {
+      "tier": "4G",
+      "valid_exact": 22,
+      "total_queries": 22,
+      "cold_sum_s": 167.086,
+      "hot_best_of_3_sum_s": 164.458,
+      "cost_per_suite_usd": 0.032279,
+      "cost_x_runtime_combined_usds": 5.3085,
+      "cost_x_runtime_compute_only_usds": 4.794,
+      "cpu_s_total": 1133.75,
+      "vmhwm_mib": 1994.75,
+      "vmswap_mib": 0.0,
+      "ebs_read_gb": 340.429,
+      "ebs_write_gb": 3.571,
+      "cgroup": {
+        "cg_peak_mib": 3306.61,
+        "swap_peak_bytes": 0,
+        "cg_max": 0,
+        "cg_oom_kill": 0
+      },
+      "memory_reconcile": {
+        "ledger_root_used": 135312968,
+        "ledger_root_cap": 3006477107,
+        "ledger_effective_cap": 2972922675,
+        "eps_bytes": 33554432,
+        "global_alloc_live": 73406256,
+        "smaps_rss_anon": 143056896,
+        "smaps_rss": 153096192,
+        "cgroup_memory_current": 1524682752,
+        "cgroup_memory_peak": 3467235328,
+        "cgroup_swap_peak": 0,
+        "untracked_mmap_count": 0,
+        "drift_bytes": 7743928,
+        "within_eps": true
+      }
+    },
+    "matched_duckdb_2_0_1_native_reference": {
+      "tier_8g_hot_s": 152.58,
+      "tier_8g_cxr_combined_usds": 4.5694,
+      "tier_8g_valid": "22/22",
+      "tier_4g_hot_s": 220.4,
+      "tier_4g_cxr_combined_usds": 9.5344,
+      "tier_4g_valid": "22/22",
+      "parquet_tier_8g_valid": "21/22 (Q13 OOM)",
+      "parquet_tier_4g_valid": "20/22 (Q10,Q13 OOM)"
+    }
+  },
+  "pricing_assumptions_usd_hr": {
+    "c6a.4xlarge_compute": 0.612,
+    "c6a.4xlarge_combined_gp3": 0.749,
+    "c8g.4xlarge_compute": 0.6381,
+    "c8g.4xlarge_combined_gp3": 0.7066
+  }
+}
